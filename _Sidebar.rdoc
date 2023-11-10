@@ -1,0 +1,30 @@
+{
+  "result": {
+    "id": "<ZONE_PHASE_RULESET_ID>",
+    "name": "Zone-level Ruleset 1",
+    "description": "",
+    "kind": "zone",
+    "version": "latest",
+    "rules": [
+      {
+        "id": "<RULE_ID>",
+        "version": "1",
+        "action": "execute",
+        "action_parameters": {
+          "id": "<CLOUDFLARE_MANAGED_RULESET_ID>",
+          "version": "3"
+        },
+        "expression": "true",
+        "description": "Execute Cloudflare Managed Ruleset on my zone ruleset",
+        "last_updated": "2021-03-18T18:08:14.003361Z",
+        "ref": "<RULE_REF>",
+        "enabled": true
+      }
+    ],
+    "last_updated": "2021-03-18T18:08:14.003361Z",
+    "phase": "http_request_firewall_managed"
+  },
+  "success": true,
+  "errors": [],
+  "messages": []
+}
